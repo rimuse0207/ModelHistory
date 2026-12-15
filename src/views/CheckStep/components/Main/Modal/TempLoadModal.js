@@ -73,7 +73,12 @@ export function TempLoadModal({
                       </SummaryText>
 
                       <MetaDataRow>
-                        <span>작성자: {item.writerName || "관리자"}</span>
+                        <span>
+                          작성자:{" "}
+                          {item.fullName
+                            ? `${item.departmentName} ${item.fullName} ${item.titleName}`
+                            : "관리자"}
+                        </span>
                         <span className="divider">|</span>
                         <span>입력 항목: {item.filledCount || 0}개 채움</span>
                       </MetaDataRow>
